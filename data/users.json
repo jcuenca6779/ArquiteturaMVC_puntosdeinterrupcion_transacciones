@@ -1,0 +1,8 @@
+{
+  "users": {
+    "diogo": {
+      "email": "diogo@restaurante.com",
+      "password_hash": "scrypt:32768:8:1$FQ5YdJODWJK5j2xm$7ee5da9f01b043261e7ae78c7ececed37605f6cab2568f40dc9567af32933b5deed214707279fa37c9c7815e5a5e050ffb7eaa99d31ac7047bb046d0bbb91fd4"
+    }
+  }
+}

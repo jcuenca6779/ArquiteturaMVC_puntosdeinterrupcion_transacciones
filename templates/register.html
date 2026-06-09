@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Crear cuenta</h1>
+      <p class="hint">Contraseña mínimo 6 caracteres. Correo con <code>@</code> y punto en el dominio.</p>
+      <form method="post" action="{{ url_for('register') }}" novalidate>
+        <label for="username">Nombre de usuario</label>
+        <input id="username" name="username" type="text" autocomplete="username" required />
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+
+        <label for="password">Contraseña</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required />
+
+        <button type="submit">Registrarse</button>
+      </form>
+      <p
+        id="message"
+        class="message{% if message_type %} {{ message_type }}{% endif %}"
+        role="status"
+        aria-live="polite"
+      >
+        {% if message %}{{ message }}{% endif %}
+      </p>
+      <p class="nav"><a href="{{ url_for('login_form') }}">¿Ya tienes cuenta? Inicia sesión</a></p>
+    </main>
+  </body>
+</html>
